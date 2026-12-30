@@ -1,8 +1,6 @@
-resource "azurerm_resource_group" "main" {
- name     = var.resource_group_name
- location = var.location
+# ---------- Groupe de ressources ----------
 
- tags = {
-   managed_by = "terraform"
- }
+resource "azurerm_resource_group" "rg" {
+  name     = "${var.app_name}-tf-rg"
+  location = var.location
 }
