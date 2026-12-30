@@ -36,3 +36,9 @@ variable "min_replicas" {
   type        = number
   default     = 0
 }
+
+variable "app_enabled" {
+  description = "false = application supprimee, true = application en ligne"
+  type        = bool
+  default     = true
+}

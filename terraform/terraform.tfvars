@@ -2,3 +2,4 @@
 acr_name="monsiteacr456"
 image_tag="v3"
 container_port=8000
+app_enabled=false

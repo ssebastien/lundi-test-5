@@ -1,3 +1,3 @@
 output "url" {
-  value = "https://${azurerm_container_app.site.ingress[0].fqdn}"
+  value = var.app_enabled ? "https://${azurerm_container_app.site[0].ingress[0].fqdn}" : "application arretee"
 }
